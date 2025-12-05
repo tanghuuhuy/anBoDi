@@ -1,0 +1,82 @@
+﻿cl : command line  warning D9035: option 'Gm' has been deprecated and will be removed in a future release
+  example1.cpp
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\mat.h(581,5): warning C4566: character represented by universal-character-name '\u0111' cannot be represented in the current code page (1252)
+  (compiling source file 'example1.cpp')
+  
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\mat.h(581,5): warning C4566: character represented by universal-character-name '\u1ED3' cannot be represented in the current code page (1252)
+  (compiling source file 'example1.cpp')
+  
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\mat.h(581,5): warning C4566: character represented by universal-character-name '\u1ECD' cannot be represented in the current code page (1252)
+  (compiling source file 'example1.cpp')
+  
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\mat.h(770,5): warning C4566: character represented by universal-character-name '\u0111' cannot be represented in the current code page (1252)
+  (compiling source file 'example1.cpp')
+  
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\mat.h(770,5): warning C4566: character represented by universal-character-name '\u1ED3' cannot be represented in the current code page (1252)
+  (compiling source file 'example1.cpp')
+  
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\mat.h(770,5): warning C4566: character represented by universal-character-name '\u1ECD' cannot be represented in the current code page (1252)
+  (compiling source file 'example1.cpp')
+  
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\mat.h(777,5): warning C4566: character represented by universal-character-name '\u0111' cannot be represented in the current code page (1252)
+  (compiling source file 'example1.cpp')
+  
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\mat.h(777,5): warning C4566: character represented by universal-character-name '\u1ED3' cannot be represented in the current code page (1252)
+  (compiling source file 'example1.cpp')
+  
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\mat.h(777,5): warning C4566: character represented by universal-character-name '\u1ECD' cannot be represented in the current code page (1252)
+  (compiling source file 'example1.cpp')
+  
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\mat.h(784,5): warning C4566: character represented by universal-character-name '\u0111' cannot be represented in the current code page (1252)
+  (compiling source file 'example1.cpp')
+  
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\mat.h(784,5): warning C4566: character represented by universal-character-name '\u1ED3' cannot be represented in the current code page (1252)
+  (compiling source file 'example1.cpp')
+  
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\mat.h(784,5): warning C4566: character represented by universal-character-name '\u1ECD' cannot be represented in the current code page (1252)
+  (compiling source file 'example1.cpp')
+  
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(26,26): warning C4305: 'argument': truncation from 'double' to 'GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(31,24): warning C4305: 'argument': truncation from 'double' to 'GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(52,21): warning C4305: 'initializing': truncation from 'double' to 'GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(52,28): warning C4305: 'initializing': truncation from 'double' to 'GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(52,35): warning C4305: 'initializing': truncation from 'double' to 'GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(57,13): warning C4305: 'initializing': truncation from 'double' to 'GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(170,30): warning C4305: 'argument': truncation from 'double' to 'GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(171,34): warning C4305: 'argument': truncation from 'double' to 'GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(171,29): warning C4305: 'argument': truncation from 'double' to 'GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(171,24): warning C4305: 'argument': truncation from 'double' to 'GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(176,51): warning C4244: 'argument': conversion from 'double' to 'GLfloat', possible loss of data
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(176,40): warning C4244: 'argument': conversion from 'double' to 'GLfloat', possible loss of data
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(176,29): warning C4244: 'argument': conversion from 'double' to 'GLfloat', possible loss of data
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(303,55): warning C4305: 'argument': truncation from 'double' to 'const GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(303,50): warning C4305: 'argument': truncation from 'double' to 'const GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(303,44): warning C4305: 'argument': truncation from 'double' to 'const GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(308,55): warning C4305: 'argument': truncation from 'double' to 'const GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(308,50): warning C4305: 'argument': truncation from 'double' to 'const GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(308,44): warning C4305: 'argument': truncation from 'double' to 'const GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(313,56): warning C4305: 'argument': truncation from 'double' to 'const GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(313,50): warning C4305: 'argument': truncation from 'double' to 'const GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(313,44): warning C4305: 'argument': truncation from 'double' to 'const GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(322,10): warning C4305: 'argument': truncation from 'double' to 'GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(324,21): warning C4305: 'argument': truncation from 'double' to 'GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(324,11): warning C4305: 'argument': truncation from 'double' to 'GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(325,21): warning C4305: 'argument': truncation from 'double' to 'GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(325,11): warning C4305: 'argument': truncation from 'double' to 'GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(328,17): warning C4305: 'argument': truncation from 'double' to 'GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(328,10): warning C4305: 'argument': truncation from 'double' to 'GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(329,17): warning C4305: 'argument': truncation from 'double' to 'GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(329,10): warning C4305: 'argument': truncation from 'double' to 'GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(330,17): warning C4305: 'argument': truncation from 'double' to 'GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(330,10): warning C4305: 'argument': truncation from 'double' to 'GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(331,17): warning C4305: 'argument': truncation from 'double' to 'GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(331,10): warning C4305: 'argument': truncation from 'double' to 'GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(339,21): warning C4305: 'argument': truncation from 'double' to 'GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(339,15): warning C4305: 'argument': truncation from 'double' to 'GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(339,8): warning C4305: 'argument': truncation from 'double' to 'GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(353,12): warning C4305: 'initializing': truncation from 'double' to 'GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(353,23): warning C4305: 'initializing': truncation from 'double' to 'GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(354,12): warning C4305: 'initializing': truncation from 'double' to 'GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(354,23): warning C4305: 'initializing': truncation from 'double' to 'GLfloat'
+C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\GLSLExperiment\example1.cpp(355,13): warning C4305: 'initializing': truncation from 'double' to 'GLfloat'
+  GLSLExperiment.vcxproj -> C:\Users\Asus\Desktop\btl môn đồ họa\goc\BaiTHso3_2_project_Cube\Debug\GLSLExperiment.exe

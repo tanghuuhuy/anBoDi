@@ -208,11 +208,16 @@
 
 	#pragma region
 	GLfloat door[2] = { 0,0 }, theta_model[3] = { 0,0,0 }, namcua[] = { 0,0 };
+	GLfloat phi1 = 0;
+	GLfloat tuQuay = 0;
+	GLfloat theTa1[] = { 0,0,0 };
 	mat4 cuatrai;
 	mat4 cuaphai;
 	mat4 instance;
 	mat4 tempModel;
 	mat4 model_tu_do;
+	mat4 model_quat;
+
 
 	#pragma endregion 
 
@@ -297,20 +302,24 @@
 
 
 	// Tủ đồ 
-
-	GLfloat theta5[] = { 0,0 };
-	void thantu(GLfloat x, GLfloat y, GLfloat z) {
+	//GLfloat theta5[] = { 0,0 };
+	void thanTu(GLfloat x, GLfloat y, GLfloat z) {
 		mat4 change = Translate(x, y, z) * Scale(0.03, 1.2, 1.6);
 		glUniformMatrix4fv(model_loc, 1, GL_TRUE, model_tu_do * change);
 		glDrawArrays(GL_TRIANGLES, 0, NumPoints);
 	}
-	void thanhtu(GLfloat x, GLfloat y, GLfloat z) {
+	void thanhTu(GLfloat x, GLfloat y, GLfloat z) {
 		mat4 change = Translate(x, y, z) * Scale(0.37, 1.2, 0.02);
 		glUniformMatrix4fv(model_loc, 1, GL_TRUE, model_tu_do * change);
 		glDrawArrays(GL_TRIANGLES, 0, NumPoints);
 	}
-	void ngantu(GLfloat x, GLfloat y, GLfloat z) {
+	void nganTu(GLfloat x, GLfloat y, GLfloat z) {
 		mat4 change = Translate(x, y, z) * Scale(0.37, 0.03, 1.56);
+		glUniformMatrix4fv(model_loc, 1, GL_TRUE, model_tu_do * change);
+		glDrawArrays(GL_TRIANGLES, 0, NumPoints);
+	}
+	void thanhNganDoc(GLfloat x, GLfloat y, GLfloat z) {
+		mat4 change = Translate(x, y, z) * Scale(0.37, 0.8, 0.02);
 		glUniformMatrix4fv(model_loc, 1, GL_TRUE, model_tu_do * change);
 		glDrawArrays(GL_TRIANGLES, 0, NumPoints);
 	}
@@ -319,24 +328,68 @@
 	{
 		paintColor(160, 82, 45);
 		model_tu_do = tempModel * Translate(w, e, r) * Scale(Sx, Sy, Sz) * RotateX(a) * RotateY(b) * RotateZ(c);
-		thantu(0.215, 0, 0);
+		thanTu(0.215, 0, 0);
 		paintColor(193, 72, 232);
-		thanhtu(0.015, 0, 0.785);
-		thanhtu(0.015, 0, -0.785);
+		thanhTu(0.015, 0, 0.785);
+		thanhTu(0.015, 0, -0.785);
+
+		thanhNganDoc(0.015, -0.2, 0.27);
+		thanhNganDoc(0.015, -0.2, -0.27);
 
 		paintColor(193, 72, 232);
-		ngantu(0.015, 0.585, 0);
-		ngantu(0.015, -0.585, 0);
-		ngantu(0.015, 0.215, 0);
-		ngantu(0.015, -0.185, 0);
+		nganTu(0.015, 0.585, 0);
+		nganTu(0.015, -0.585, 0);
+		nganTu(0.015, 0.215, 0);
 	}
 
+	//quat tran
 
-	// Phan ve hinh chung cua cai tu o day nhe' 
+	void hinhTron() {
+		for (float i = 0; i < 360; i++) {
+			mat4 a = RotateY(i) * Scale(0.1f, 0.05f, 0.1f);
+			glUniformMatrix4fv(model_loc, 1, GL_TRUE, model_quat * a);
+			glDrawArrays(GL_TRIANGLES, 0, NumPoints);
+		}
+	}
+	void CacBoPhanQuat(float Tx, float Ty, float Tz, float Sx, float Sy, float Sz, float Ry) {
+		mat4 a = Translate(Tx, Ty, Tz) * RotateY(Ry) * Scale(Sx, Sy, Sz);
+		glUniformMatrix4fv(model_loc, 1, GL_TRUE, model_quat * a);
+		glDrawArrays(GL_TRIANGLES, 0, NumPoints);
+
+	}
+
+	void quat()
+	{
+
+		model_quat = tempModel * Translate(0, 0.8, -2.0) * Scale(2.3, 2.3, 2.3) * Translate(theTa1[0], theTa1[1], theTa1[2]) ;
+
+		paintColor(103, 230, 0);
+		CacBoPhanQuat(0, 0.15, 0, 0.03, 0.3, 0.03, 0); // trụ quạt
+
+		model_quat *= RotateY(phi1) * RotateY(tuQuay);
+		paintColor(103, 0, 230);
+		hinhTron();
+
+		paintColor(255, 255, 0); 
+		CacBoPhanQuat(0, 0, 0, 0.6, 0.01, 0.05, 10); //cánh quạt 1
+		CacBoPhanQuat(0, 0, 0, 0.6, 0.01, 0.05, 100);  // cánh quạt 2
+	}
+
+	void quayOy() {
+		tuQuay += 0.2;
+		if (tuQuay > 360) {
+			tuQuay = -360;
+		}
+		glutPostRedisplay();
+	}
+
+	// Phan ve hinh chung o day nhe' 
 	void veHinh() {
 
 		//  vẽ cái tủ
 		tuDo(-0.61, -0.3, 3.32, 0, -90, 0, 3, 2, 3); 
+		//quat tran 
+		quat();
 
 	}
 
@@ -465,6 +518,45 @@
 			if (QuayCamera[3] <= -90) QuayCamera[3] = -90;
 			break;
 
+			// quat tran: 
+		case'A':
+			theTa1[0] += 0.1;
+			glutPostRedisplay();
+			break;
+		case 'D':
+			theTa1[0] -= 0.1;
+			glutPostRedisplay();
+			break;
+		case'W':
+			theTa1[2] += 0.1;
+			glutPostRedisplay();
+			break;
+		case 'S':
+			theTa1[2] -= 0.1;
+			glutPostRedisplay();
+			break;
+
+		case '7':
+			glutIdleFunc(NULL);
+			break;
+		case '8':
+			phi1 += 10;
+			if (phi1 > 360)
+				phi1 = 0;
+			glutPostRedisplay();
+			break;
+		case '9':
+			phi1 += 20;
+			if (phi1 > 360)
+				phi1 = 0;
+			glutPostRedisplay();
+			break;
+		case 'q':
+			phi1 -= 10;
+			if (phi1 > 360)
+				phi1 = 0;
+			glutPostRedisplay();
+			break;
 		}
 
 	}
@@ -479,7 +571,7 @@
 		glutInitDisplayMode(GLUT_DOUBLE | GLUT_RGBA);
 		glutInitWindowSize(1000, 900);
 		glutInitWindowPosition(300, 0);
-		glutCreateWindow("Drawing a Cube");
+		glutCreateWindow("CUA HANG BAN QUAT");
 
 		glewInit();
 
@@ -489,7 +581,7 @@
 
 		glutDisplayFunc(display);
 		glutKeyboardFunc(keyboard);
-
+		glutIdleFunc(quayOy);
 
 		glutMainLoop();
 	}
